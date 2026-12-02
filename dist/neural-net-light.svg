@@ -129,13 +129,13 @@
     <!-- Telemetry Cards -->
     <g transform="translate(480, 0)">
       <text x="0" y="5" class="mono hud-muted">ANNUAL FLUX</text>
-      <text x="0" y="20" class="mono hud-val">61 <tspan font-size="8" fill="#94a3b8">COMMITS</tspan></text>
+      <text x="0" y="20" class="mono hud-val">63 <tspan font-size="8" fill="#94a3b8">COMMITS</tspan></text>
 
       <text x="105" y="5" class="mono hud-muted">ACTIVE NODES</text>
-      <text x="105" y="20" class="mono hud-val">38 <tspan font-size="8" fill="#94a3b8">/371</tspan></text>
+      <text x="105" y="20" class="mono hud-val">39 <tspan font-size="8" fill="#94a3b8">/371</tspan></text>
 
       <text x="200" y="5" class="mono hud-muted">SYNAPSES</text>
-      <text x="200" y="20" class="mono hud-val">84 <tspan font-size="8" fill="#94a3b8">LINKS</tspan></text>
+      <text x="200" y="20" class="mono hud-val">87 <tspan font-size="8" fill="#94a3b8">LINKS</tspan></text>
 
       <text x="290" y="5" class="mono hud-muted">MAX BURST</text>
       <text x="290" y="20" class="mono hud-val">8 <tspan font-size="8" fill="#94a3b8">/DAY</tspan></text>
@@ -588,97 +588,103 @@
       <path d="M 819.0 197.0 C 826.0 197.0, 827.5 181.5, 834.5 181.5" class="syn-base" stroke-width="0.8" />
       <path d="M 834.5 119.5 C 841.5 119.5, 843.0 119.5, 850.0 119.5" class="syn-base" stroke-width="0.8" />
       <path d="M 834.5 119.5 C 841.5 119.5, 843.0 104.0, 850.0 104.0" class="syn-base" stroke-width="0.8" />
+      <path d="M 834.5 119.5 C 841.5 119.5, 843.0 150.5, 850.0 150.5" class="syn-base" stroke-width="0.8" />
       <path d="M 834.5 135.0 C 841.5 135.0, 843.0 119.5, 850.0 119.5" class="syn-base" stroke-width="0.8" />
+      <path d="M 834.5 135.0 C 841.5 135.0, 843.0 150.5, 850.0 150.5" class="syn-base" stroke-width="0.8" />
       <path d="M 834.5 135.0 C 841.5 135.0, 843.0 104.0, 850.0 104.0" class="syn-base" stroke-width="0.8" />
       <path d="M 834.5 181.5 Q 840.5 189.3, 834.5 197.0" class="syn-base" stroke-width="0.8" />
+      <path d="M 834.5 181.5 C 841.5 181.5, 843.0 150.5, 850.0 150.5" class="syn-base" stroke-width="0.8" />
     </g>
 
     <!-- 3. Bioluminescent Signal Pulses -->
     <g id="synapses-pulses">
-      <path d="M 400.5 166.0 C 421.4 166.0, 426.1 104.0, 447.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:1.5s;animation-duration:3.42s;" />
-      <path d="M 447.0 104.0 C 467.9 104.0, 472.6 119.5, 493.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.01s;animation-duration:4.07s;" />
-      <path d="M 493.5 119.5 C 514.4 119.5, 519.1 197.0, 540.0 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:1.95s;animation-duration:3.6s;" />
-      <path d="M 540.0 197.0 C 547.0 197.0, 548.5 150.5, 555.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2s;animation-duration:3.33s;" />
-      <path d="M 679.5 150.5 C 686.5 150.5, 688.0 150.5, 695.0 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.67s;animation-duration:3.58s;" />
-      <path d="M 679.5 150.5 C 686.5 150.5, 688.0 197.0, 695.0 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.16s;animation-duration:4.56s;" />
-      <path d="M 695.0 150.5 C 715.9 150.5, 720.6 150.5, 741.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.85s;animation-duration:3.83s;" />
-      <path d="M 695.0 150.5 C 715.9 150.5, 720.6 135.0, 741.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.74s;animation-duration:3.61s;" />
-      <path d="M 695.0 197.0 C 715.9 197.0, 720.6 150.5, 741.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.02s;animation-duration:4.17s;" />
-      <path d="M 695.0 197.0 C 715.9 197.0, 720.6 135.0, 741.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.65s;animation-duration:3.43s;" />
-      <path d="M 741.5 135.0 Q 747.5 142.8, 741.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.21s;animation-duration:4.19s;" />
-      <path d="M 741.5 135.0 C 755.5 135.0, 758.5 135.0, 772.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.42s;animation-duration:4.61s;" />
-      <path d="M 741.5 135.0 C 748.5 135.0, 750.0 104.0, 757.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.37s;animation-duration:4.5s;" />
-      <path d="M 741.5 150.5 Q 735.5 142.8, 741.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3s;animation-duration:3.77s;" />
-      <path d="M 741.5 150.5 C 755.5 150.5, 758.5 150.5, 772.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.83s;animation-duration:3.43s;" />
-      <path d="M 741.5 150.5 C 748.5 150.5, 750.0 181.5, 757.0 181.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.16s;animation-duration:4.08s;" />
-      <path d="M 757.0 104.0 C 764.0 104.0, 765.5 119.5, 772.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.5s;animation-duration:4.64s;" />
-      <path d="M 757.0 104.0 C 764.0 104.0, 765.5 135.0, 772.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.21s;animation-duration:4.07s;" />
-      <path d="M 757.0 104.0 C 764.0 104.0, 765.5 150.5, 772.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.82s;animation-duration:3.29s;" />
-      <path d="M 757.0 181.5 Q 763.0 189.3, 757.0 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.53s;animation-duration:4.71s;" />
-      <path d="M 757.0 181.5 C 764.0 181.5, 765.5 181.5, 772.5 181.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.11s;animation-duration:3.86s;" />
-      <path d="M 757.0 181.5 C 764.0 181.5, 765.5 166.0, 772.5 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.21s;animation-duration:4.06s;" />
-      <path d="M 757.0 197.0 Q 751.0 189.3, 757.0 181.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.32s;animation-duration:4.28s;" />
-      <path d="M 757.0 197.0 C 764.0 197.0, 765.5 197.0, 772.5 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.42s;animation-duration:4.49s;" />
-      <path d="M 757.0 197.0 C 764.0 197.0, 765.5 181.5, 772.5 181.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.16s;animation-duration:3.96s;" />
-      <path d="M 772.5 119.5 Q 778.5 127.3, 772.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.16s;animation-duration:3.83s;" />
-      <path d="M 772.5 119.5 C 779.5 119.5, 781.0 119.5, 788.0 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.57s;animation-duration:4.67s;" />
-      <path d="M 772.5 119.5 C 779.5 119.5, 781.0 104.0, 788.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.35s;animation-duration:4.23s;" />
-      <path d="M 772.5 135.0 Q 766.5 127.3, 772.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.18s;animation-duration:3.88s;" />
-      <path d="M 772.5 135.0 Q 778.5 142.8, 772.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.06s;animation-duration:3.65s;" />
-      <path d="M 772.5 135.0 C 779.5 135.0, 781.0 135.0, 788.0 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.08s;animation-duration:3.68s;" />
-      <path d="M 772.5 150.5 Q 778.5 158.3, 772.5 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:2.88s;animation-duration:3.28s;" />
-      <path d="M 772.5 150.5 C 779.5 150.5, 781.0 135.0, 788.0 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.4s;animation-duration:4.32s;" />
-      <path d="M 772.5 150.5 C 779.5 150.5, 781.0 166.0, 788.0 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.84s;animation-duration:3.21s;" />
-      <path d="M 772.5 166.0 Q 778.5 173.8, 772.5 181.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.41s;animation-duration:4.35s;" />
-      <path d="M 772.5 166.0 C 779.5 166.0, 781.0 166.0, 788.0 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:2.96s;animation-duration:3.44s;" />
-      <path d="M 772.5 166.0 C 786.5 166.0, 789.5 166.0, 803.5 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:2.97s;animation-duration:3.47s;" />
-      <path d="M 772.5 181.5 Q 766.5 173.8, 772.5 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.18s;animation-duration:3.88s;" />
-      <path d="M 772.5 181.5 Q 778.5 189.3, 772.5 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.52s;animation-duration:4.56s;" />
-      <path d="M 772.5 181.5 C 779.5 181.5, 781.0 166.0, 788.0 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.42s;animation-duration:4.36s;" />
-      <path d="M 772.5 197.0 C 786.5 197.0, 789.5 166.0, 803.5 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.02s;animation-duration:3.56s;" />
-      <path d="M 772.5 197.0 C 786.5 197.0, 789.5 150.5, 803.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:2.97s;animation-duration:3.46s;" />
-      <path d="M 772.5 197.0 C 779.5 197.0, 781.0 135.0, 788.0 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:2.98s;animation-duration:3.48s;" />
-      <path d="M 788.0 104.0 Q 794.0 111.8, 788.0 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.06s;animation-duration:3.52s;" />
-      <path d="M 788.0 104.0 C 795.0 104.0, 796.5 104.0, 803.5 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.95s;animation-duration:3.31s;" />
-      <path d="M 788.0 104.0 C 795.0 104.0, 796.5 119.5, 803.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.94s;animation-duration:3.29s;" />
-      <path d="M 788.0 119.5 Q 782.0 111.8, 788.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.22s;animation-duration:3.83s;" />
-      <path d="M 788.0 119.5 C 795.0 119.5, 796.5 119.5, 803.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.28s;animation-duration:3.96s;" />
-      <path d="M 788.0 119.5 C 795.0 119.5, 796.5 104.0, 803.5 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.46s;animation-duration:4.32s;" />
-      <path d="M 788.0 135.0 Q 782.0 127.3, 788.0 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.18s;animation-duration:3.76s;" />
-      <path d="M 788.0 135.0 C 795.0 135.0, 796.5 135.0, 803.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.31s;animation-duration:4.02s;" />
-      <path d="M 788.0 135.0 C 795.0 135.0, 796.5 119.5, 803.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.24s;animation-duration:3.88s;" />
-      <path d="M 788.0 166.0 C 795.0 166.0, 796.5 166.0, 803.5 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.07s;animation-duration:3.55s;" />
-      <path d="M 788.0 166.0 C 795.0 166.0, 796.5 150.5, 803.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.61s;animation-duration:4.62s;" />
-      <path d="M 788.0 166.0 C 795.0 166.0, 796.5 135.0, 803.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.46s;animation-duration:4.32s;" />
-      <path d="M 803.5 104.0 C 810.5 104.0, 812.0 104.0, 819.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.56s;animation-duration:4.4s;" />
-      <path d="M 803.5 104.0 C 817.5 104.0, 820.5 119.5, 834.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.54s;animation-duration:4.36s;" />
-      <path d="M 803.5 104.0 C 817.5 104.0, 820.5 135.0, 834.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.49s;animation-duration:4.27s;" />
-      <path d="M 803.5 119.5 Q 797.5 111.8, 803.5 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.61s;animation-duration:4.51s;" />
-      <path d="M 803.5 119.5 Q 809.5 127.3, 803.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.37s;animation-duration:4.03s;" />
-      <path d="M 803.5 119.5 C 810.5 119.5, 812.0 104.0, 819.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.97s;animation-duration:3.21s;" />
-      <path d="M 803.5 135.0 Q 809.5 142.8, 803.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.55s;animation-duration:4.39s;" />
-      <path d="M 803.5 135.0 C 817.5 135.0, 820.5 135.0, 834.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.5s;animation-duration:4.29s;" />
-      <path d="M 803.5 135.0 C 810.5 135.0, 812.0 104.0, 819.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.12s;animation-duration:3.52s;" />
-      <path d="M 803.5 150.5 C 810.5 150.5, 812.0 181.5, 819.0 181.5" pathLength="100" class="syn-pulse" stroke="#6366f1" stroke-width="2.2" style="animation-delay:3.33s;animation-duration:3.94s;" />
-      <path d="M 803.5 150.5 C 817.5 150.5, 820.5 135.0, 834.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.57s;animation-duration:4.42s;" />
-      <path d="M 803.5 150.5 C 817.5 150.5, 820.5 119.5, 834.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.47s;animation-duration:4.23s;" />
-      <path d="M 803.5 166.0 C 810.5 166.0, 812.0 181.5, 819.0 181.5" pathLength="100" class="syn-pulse" stroke="#6366f1" stroke-width="2.2" style="animation-delay:3.65s;animation-duration:4.58s;" />
-      <path d="M 803.5 166.0 C 810.5 166.0, 812.0 197.0, 819.0 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.06s;animation-duration:3.41s;" />
-      <path d="M 803.5 166.0 C 817.5 166.0, 820.5 181.5, 834.5 181.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.2s;animation-duration:3.68s;" />
-      <path d="M 819.0 104.0 C 826.0 104.0, 827.5 119.5, 834.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.74s;animation-duration:4.64s;" />
-      <path d="M 819.0 104.0 C 833.0 104.0, 836.0 104.0, 850.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.15s;animation-duration:3.47s;" />
-      <path d="M 819.0 104.0 C 833.0 104.0, 836.0 119.5, 850.0 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.66s;animation-duration:4.49s;" />
-      <path d="M 819.0 181.5 Q 825.0 189.3, 819.0 197.0" pathLength="100" class="syn-pulse" stroke="#6366f1" stroke-width="2.2" style="animation-delay:3.52s;animation-duration:4.21s;" />
-      <path d="M 819.0 181.5 C 826.0 181.5, 827.5 181.5, 834.5 181.5" pathLength="100" class="syn-pulse" stroke="#6366f1" stroke-width="2.2" style="animation-delay:3.68s;animation-duration:4.53s;" />
-      <path d="M 819.0 181.5 C 826.0 181.5, 827.5 197.0, 834.5 197.0" pathLength="100" class="syn-pulse" stroke="#6366f1" stroke-width="2.2" style="animation-delay:3.04s;animation-duration:3.25s;" />
-      <path d="M 819.0 197.0 Q 813.0 189.3, 819.0 181.5" pathLength="100" class="syn-pulse" stroke="#6366f1" stroke-width="2.2" style="animation-delay:3.16s;animation-duration:3.47s;" />
-      <path d="M 819.0 197.0 C 826.0 197.0, 827.5 197.0, 834.5 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.71s;animation-duration:4.57s;" />
-      <path d="M 819.0 197.0 C 826.0 197.0, 827.5 181.5, 834.5 181.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.71s;animation-duration:4.58s;" />
-      <path d="M 834.5 119.5 C 841.5 119.5, 843.0 119.5, 850.0 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.23s;animation-duration:3.51s;" />
-      <path d="M 834.5 119.5 C 841.5 119.5, 843.0 104.0, 850.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.79s;animation-duration:4.63s;" />
-      <path d="M 834.5 135.0 C 841.5 135.0, 843.0 119.5, 850.0 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.57s;animation-duration:4.18s;" />
-      <path d="M 834.5 135.0 C 841.5 135.0, 843.0 104.0, 850.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.49s;animation-duration:4.03s;" />
-      <path d="M 834.5 181.5 Q 840.5 189.3, 834.5 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.11s;animation-duration:3.27s;" />
+      <path d="M 400.5 166.0 C 421.4 166.0, 426.1 104.0, 447.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:1.82s;animation-duration:4.07s;" />
+      <path d="M 447.0 104.0 C 467.9 104.0, 472.6 119.5, 493.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:1.77s;animation-duration:3.6s;" />
+      <path d="M 493.5 119.5 C 514.4 119.5, 519.1 197.0, 540.0 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:1.82s;animation-duration:3.33s;" />
+      <path d="M 540.0 197.0 C 547.0 197.0, 548.5 150.5, 555.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.12s;animation-duration:3.58s;" />
+      <path d="M 679.5 150.5 C 686.5 150.5, 688.0 150.5, 695.0 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.16s;animation-duration:4.56s;" />
+      <path d="M 679.5 150.5 C 686.5 150.5, 688.0 197.0, 695.0 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.79s;animation-duration:3.83s;" />
+      <path d="M 695.0 150.5 C 715.9 150.5, 720.6 150.5, 741.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.74s;animation-duration:3.61s;" />
+      <path d="M 695.0 150.5 C 715.9 150.5, 720.6 135.0, 741.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.02s;animation-duration:4.17s;" />
+      <path d="M 695.0 197.0 C 715.9 197.0, 720.6 150.5, 741.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.65s;animation-duration:3.43s;" />
+      <path d="M 695.0 197.0 C 715.9 197.0, 720.6 135.0, 741.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.03s;animation-duration:4.19s;" />
+      <path d="M 741.5 135.0 Q 747.5 142.8, 741.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.42s;animation-duration:4.61s;" />
+      <path d="M 741.5 135.0 C 755.5 135.0, 758.5 135.0, 772.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.37s;animation-duration:4.5s;" />
+      <path d="M 741.5 135.0 C 748.5 135.0, 750.0 104.0, 757.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3s;animation-duration:3.77s;" />
+      <path d="M 741.5 150.5 Q 735.5 142.8, 741.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.83s;animation-duration:3.43s;" />
+      <path d="M 741.5 150.5 C 755.5 150.5, 758.5 150.5, 772.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.16s;animation-duration:4.08s;" />
+      <path d="M 741.5 150.5 C 748.5 150.5, 750.0 181.5, 757.0 181.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.44s;animation-duration:4.64s;" />
+      <path d="M 757.0 104.0 C 764.0 104.0, 765.5 119.5, 772.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.21s;animation-duration:4.07s;" />
+      <path d="M 757.0 104.0 C 764.0 104.0, 765.5 135.0, 772.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.82s;animation-duration:3.29s;" />
+      <path d="M 757.0 104.0 C 764.0 104.0, 765.5 150.5, 772.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.53s;animation-duration:4.71s;" />
+      <path d="M 757.0 181.5 Q 763.0 189.3, 757.0 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.11s;animation-duration:3.86s;" />
+      <path d="M 757.0 181.5 C 764.0 181.5, 765.5 181.5, 772.5 181.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.21s;animation-duration:4.06s;" />
+      <path d="M 757.0 181.5 C 764.0 181.5, 765.5 166.0, 772.5 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.32s;animation-duration:4.28s;" />
+      <path d="M 757.0 197.0 Q 751.0 189.3, 757.0 181.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.42s;animation-duration:4.49s;" />
+      <path d="M 757.0 197.0 C 764.0 197.0, 765.5 197.0, 772.5 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.16s;animation-duration:3.96s;" />
+      <path d="M 757.0 197.0 C 764.0 197.0, 765.5 181.5, 772.5 181.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.09s;animation-duration:3.83s;" />
+      <path d="M 772.5 119.5 Q 778.5 127.3, 772.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.57s;animation-duration:4.67s;" />
+      <path d="M 772.5 119.5 C 779.5 119.5, 781.0 119.5, 788.0 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.35s;animation-duration:4.23s;" />
+      <path d="M 772.5 119.5 C 779.5 119.5, 781.0 104.0, 788.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.18s;animation-duration:3.88s;" />
+      <path d="M 772.5 135.0 Q 766.5 127.3, 772.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.06s;animation-duration:3.65s;" />
+      <path d="M 772.5 135.0 Q 778.5 142.8, 772.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.08s;animation-duration:3.68s;" />
+      <path d="M 772.5 135.0 C 779.5 135.0, 781.0 135.0, 788.0 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.88s;animation-duration:3.28s;" />
+      <path d="M 772.5 150.5 Q 778.5 158.3, 772.5 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.4s;animation-duration:4.32s;" />
+      <path d="M 772.5 150.5 C 779.5 150.5, 781.0 135.0, 788.0 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.84s;animation-duration:3.21s;" />
+      <path d="M 772.5 150.5 C 779.5 150.5, 781.0 166.0, 788.0 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.41s;animation-duration:4.35s;" />
+      <path d="M 772.5 166.0 Q 778.5 173.8, 772.5 181.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:2.96s;animation-duration:3.44s;" />
+      <path d="M 772.5 166.0 C 779.5 166.0, 781.0 166.0, 788.0 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:2.97s;animation-duration:3.47s;" />
+      <path d="M 772.5 166.0 C 786.5 166.0, 789.5 166.0, 803.5 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.18s;animation-duration:3.88s;" />
+      <path d="M 772.5 181.5 Q 766.5 173.8, 772.5 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.52s;animation-duration:4.56s;" />
+      <path d="M 772.5 181.5 Q 778.5 189.3, 772.5 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3.42s;animation-duration:4.36s;" />
+      <path d="M 772.5 181.5 C 779.5 181.5, 781.0 166.0, 788.0 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.02s;animation-duration:3.56s;" />
+      <path d="M 772.5 197.0 C 786.5 197.0, 789.5 166.0, 803.5 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:2.97s;animation-duration:3.46s;" />
+      <path d="M 772.5 197.0 C 786.5 197.0, 789.5 150.5, 803.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:2.98s;animation-duration:3.48s;" />
+      <path d="M 772.5 197.0 C 779.5 197.0, 781.0 135.0, 788.0 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.7" style="animation-delay:3s;animation-duration:3.52s;" />
+      <path d="M 788.0 104.0 Q 794.0 111.8, 788.0 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.95s;animation-duration:3.31s;" />
+      <path d="M 788.0 104.0 C 795.0 104.0, 796.5 104.0, 803.5 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.94s;animation-duration:3.29s;" />
+      <path d="M 788.0 104.0 C 795.0 104.0, 796.5 119.5, 803.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.22s;animation-duration:3.83s;" />
+      <path d="M 788.0 119.5 Q 782.0 111.8, 788.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.28s;animation-duration:3.96s;" />
+      <path d="M 788.0 119.5 C 795.0 119.5, 796.5 119.5, 803.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.46s;animation-duration:4.32s;" />
+      <path d="M 788.0 119.5 C 795.0 119.5, 796.5 104.0, 803.5 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.18s;animation-duration:3.76s;" />
+      <path d="M 788.0 135.0 Q 782.0 127.3, 788.0 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.31s;animation-duration:4.02s;" />
+      <path d="M 788.0 135.0 C 795.0 135.0, 796.5 135.0, 803.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.24s;animation-duration:3.88s;" />
+      <path d="M 788.0 135.0 C 795.0 135.0, 796.5 119.5, 803.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.07s;animation-duration:3.55s;" />
+      <path d="M 788.0 166.0 C 795.0 166.0, 796.5 166.0, 803.5 166.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.61s;animation-duration:4.62s;" />
+      <path d="M 788.0 166.0 C 795.0 166.0, 796.5 150.5, 803.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.46s;animation-duration:4.32s;" />
+      <path d="M 788.0 166.0 C 795.0 166.0, 796.5 135.0, 803.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.5s;animation-duration:4.4s;" />
+      <path d="M 803.5 104.0 C 810.5 104.0, 812.0 104.0, 819.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.54s;animation-duration:4.36s;" />
+      <path d="M 803.5 104.0 C 817.5 104.0, 820.5 119.5, 834.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.49s;animation-duration:4.27s;" />
+      <path d="M 803.5 104.0 C 817.5 104.0, 820.5 135.0, 834.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.61s;animation-duration:4.51s;" />
+      <path d="M 803.5 119.5 Q 797.5 111.8, 803.5 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.37s;animation-duration:4.03s;" />
+      <path d="M 803.5 119.5 Q 809.5 127.3, 803.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:2.97s;animation-duration:3.21s;" />
+      <path d="M 803.5 119.5 C 810.5 119.5, 812.0 104.0, 819.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.55s;animation-duration:4.39s;" />
+      <path d="M 803.5 135.0 Q 809.5 142.8, 803.5 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.5s;animation-duration:4.29s;" />
+      <path d="M 803.5 135.0 C 817.5 135.0, 820.5 135.0, 834.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.12s;animation-duration:3.52s;" />
+      <path d="M 803.5 135.0 C 810.5 135.0, 812.0 104.0, 819.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.33s;animation-duration:3.94s;" />
+      <path d="M 803.5 150.5 C 810.5 150.5, 812.0 181.5, 819.0 181.5" pathLength="100" class="syn-pulse" stroke="#6366f1" stroke-width="2.2" style="animation-delay:3.57s;animation-duration:4.42s;" />
+      <path d="M 803.5 150.5 C 817.5 150.5, 820.5 135.0, 834.5 135.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.47s;animation-duration:4.23s;" />
+      <path d="M 803.5 150.5 C 817.5 150.5, 820.5 119.5, 834.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.65s;animation-duration:4.58s;" />
+      <path d="M 803.5 166.0 C 810.5 166.0, 812.0 181.5, 819.0 181.5" pathLength="100" class="syn-pulse" stroke="#6366f1" stroke-width="2.2" style="animation-delay:3.06s;animation-duration:3.41s;" />
+      <path d="M 803.5 166.0 C 810.5 166.0, 812.0 197.0, 819.0 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.2s;animation-duration:3.68s;" />
+      <path d="M 803.5 166.0 C 817.5 166.0, 820.5 181.5, 834.5 181.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.68s;animation-duration:4.64s;" />
+      <path d="M 819.0 104.0 C 826.0 104.0, 827.5 119.5, 834.5 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.15s;animation-duration:3.47s;" />
+      <path d="M 819.0 104.0 C 833.0 104.0, 836.0 104.0, 850.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.66s;animation-duration:4.49s;" />
+      <path d="M 819.0 104.0 C 833.0 104.0, 836.0 119.5, 850.0 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.52s;animation-duration:4.21s;" />
+      <path d="M 819.0 181.5 Q 825.0 189.3, 819.0 197.0" pathLength="100" class="syn-pulse" stroke="#6366f1" stroke-width="2.2" style="animation-delay:3.68s;animation-duration:4.53s;" />
+      <path d="M 819.0 181.5 C 826.0 181.5, 827.5 181.5, 834.5 181.5" pathLength="100" class="syn-pulse" stroke="#6366f1" stroke-width="2.2" style="animation-delay:3.04s;animation-duration:3.25s;" />
+      <path d="M 819.0 181.5 C 826.0 181.5, 827.5 197.0, 834.5 197.0" pathLength="100" class="syn-pulse" stroke="#6366f1" stroke-width="2.2" style="animation-delay:3.16s;animation-duration:3.47s;" />
+      <path d="M 819.0 197.0 Q 813.0 189.3, 819.0 181.5" pathLength="100" class="syn-pulse" stroke="#6366f1" stroke-width="2.2" style="animation-delay:3.71s;animation-duration:4.57s;" />
+      <path d="M 819.0 197.0 C 826.0 197.0, 827.5 197.0, 834.5 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.71s;animation-duration:4.58s;" />
+      <path d="M 819.0 197.0 C 826.0 197.0, 827.5 181.5, 834.5 181.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.17s;animation-duration:3.51s;" />
+      <path d="M 834.5 119.5 C 841.5 119.5, 843.0 119.5, 850.0 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.79s;animation-duration:4.63s;" />
+      <path d="M 834.5 119.5 C 841.5 119.5, 843.0 104.0, 850.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.57s;animation-duration:4.18s;" />
+      <path d="M 834.5 119.5 C 841.5 119.5, 843.0 150.5, 850.0 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.49s;animation-duration:4.03s;" />
+      <path d="M 834.5 135.0 C 841.5 135.0, 843.0 119.5, 850.0 119.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.11s;animation-duration:3.27s;" />
+      <path d="M 834.5 135.0 C 841.5 135.0, 843.0 150.5, 850.0 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.26s;animation-duration:3.57s;" />
+      <path d="M 834.5 135.0 C 841.5 135.0, 843.0 104.0, 850.0 104.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.87s;animation-duration:4.77s;" />
+      <path d="M 834.5 181.5 Q 840.5 189.3, 834.5 197.0" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.61s;animation-duration:4.26s;" />
+      <path d="M 834.5 181.5 C 841.5 181.5, 843.0 150.5, 850.0 150.5" pathLength="100" class="syn-pulse" stroke="#0284c7" stroke-width="1.3" style="animation-delay:3.53s;animation-duration:4.11s;" />
     </g>
 
     <!-- 4. Active Neurons (Glow halo + core) -->
@@ -721,6 +727,7 @@
       <g class="node-active "><circle cx="834.5" cy="197.0" r="6.2" fill="#93c5fd" class="node-halo" style="animation-delay:1.37s;animation-duration:3.19s;" /><circle cx="834.5" cy="197.0" r="2.8" fill="#93c5fd" class="node-core" /></g>
       <g class="node-active "><circle cx="850.0" cy="104.0" r="6.2" fill="#93c5fd" class="node-halo" style="animation-delay:1.45s;animation-duration:3.23s;" /><circle cx="850.0" cy="104.0" r="2.8" fill="#93c5fd" class="node-core" /></g>
       <g class="node-active "><circle cx="850.0" cy="119.5" r="6.2" fill="#93c5fd" class="node-halo" style="animation-delay:2.32s;animation-duration:3.66s;" /><circle cx="850.0" cy="119.5" r="2.8" fill="#93c5fd" class="node-core" /></g>
+      <g class="node-active "><circle cx="850.0" cy="150.5" r="6.2" fill="#93c5fd" class="node-halo" style="animation-delay:0.42s;animation-duration:2.71s;" /><circle cx="850.0" cy="150.5" r="2.8" fill="#93c5fd" class="node-core" /></g>
     </g>
   </g>
 
